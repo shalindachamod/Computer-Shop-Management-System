@@ -1,26 +1,25 @@
-# 📦 Inventory & Supplier Management System
+# 💻 Computer Shop Management System (v11.1)
 
-A smart Python-based tool to manage inventory efficiently and keep track of suppliers. This system helps businesses monitor stock levels and quickly contact suppliers when items are running low.
+A professional Desktop **POS (Point of Sale)** and **Inventory Management System** tailored for computer retail businesses. Built with **Python**, this application features a sleek, modern dark-themed UI and provides end-to-end business solutions.
 
----
+## ✨ Key Features
 
-## ✨ Features
-* 📊 **Stock Tracking:** Easily monitor your current inventory levels.
-* ⚠️ **Low Stock Alerts:** Get notified when an item's quantity is below a certain limit.
-* 📞 **Supplier Integration:** Store supplier names and phone numbers directly with each item.
-* ⚡ **Quick Reordering:** Provides the supplier's contact details instantly when stock is low, so you can call and order immediately.
-* 🛠️ **Simple CLI:** User-friendly command-line interface.
+* **🔐 Secure Access:** Integrated administrative login system for data protection.
+* **📦 Inventory Control:** Track hardware with **Serial Numbers**, **Warranty** details, and **Supplier** contacts.
+* **📄 PDF Invoicing:** Automatically generates professional PDF bills for customers.
+* **📊 Business Insights:**
+    * **Visual Dashboard:** Real-time Pie Charts for daily revenue analysis.
+    * **Excel Reports:** Export weekly/monthly sales data for auditing.
+* **⚠️ Smart Alerts:** Real-time **Low Stock Notifications** and row highlighting for items below 5 units.
+* **💾 Auto-Backup:** Securely clones database files to a backup folder upon closing.
+* **🔍 Quick Search:** Instant inventory filtering and auto-suggestions during billing.
 
----
+## 🛠️ Technology Stack
 
-## 🛠️ Tech Stack
 * **Language:** Python 3.x
-* **Data Storage:** Local file system (or CSV/JSON depending on your code)
-
----
+* **UI Library:** CustomTkinter (Modern Responsive UI)
+* **Database:** Pandas & Openpyxl (Excel-based)
+* **Data Visualization:** Matplotlib
+* **PDF Engine:** FPDF2
 
 ## 🚀 Installation & Usage
-
-### 1. Clone the repository
-```bash
-git clone [https://github.com/YOUR_USERNAME/inventory-supplier-management.git](https://github.com/YOUR_USERNAME/inventory-supplier-management.git)
